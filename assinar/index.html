@@ -74,6 +74,9 @@
   .duas-col label { margin-top:14px; }
   .endereco { font-size:13px; color:var(--texto2); margin:8px 2px 0; min-height:18px; }
   .endereco.ruim { color:var(--vermelho); }
+  .garantia { background:var(--cartao); border:2px solid var(--linha); border-radius:14px; padding:12px 14px; color:var(--texto2); }
+  .garantia b { color:var(--verde); }
+  .empresa { text-align:center; margin-top:28px; padding-top:16px; border-top:1px solid var(--linha); }
   [hidden] { display:none !important; }
 </style>
 </head>
@@ -156,7 +159,8 @@
       <div class="erro" id="erro-plano" role="alert"></div>
       <button class="bt" type="submit" id="botao-plano">Continuar</button>
     </form>
-    <p class="mini">Nome, CPF e endereço vão só para o Asaas, que emite a cobrança e a nota fiscal em nome da Prontosat. A VolAnt guarda só que você é Pro, o plano e até quando. <a href="../privacidade/index.html">Política de privacidade</a></p>
+    <p class="mini garantia"><b>Arrependeu? Em até 7 dias devolvemos tudo.</b> É só escrever para o suporte. <a href="../termos/index.html#reembolso">Como funciona</a></p>
+    <p class="mini">Nome, CPF e endereço vão só para o Asaas, que emite a cobrança e a nota fiscal em nome da Prontosat. A VolAnt guarda só que você é Pro, o plano e até quando. Ao continuar, você concorda com os <a href="../termos/index.html">Termos de uso</a>. Veja também a <a href="../privacidade/index.html">Política de privacidade</a>.</p>
     <button class="link" id="sair-1">Sair desta conta</button>
   </section>
 
@@ -221,6 +225,7 @@
     <p>A sua assinatura é pela loja do celular (Google Play ou App Store). Para trocar ou cancelar, use a loja. Não precisa assinar de novo aqui.</p>
     <button class="link" id="sair-3">Sair desta conta</button>
   </section>
+  <p class="mini empresa">Prontosat Rastreamento Veicular LTDA · CNPJ 56.028.953/0001-12<br>Av. Rio Branco, 601, ap. 502, Centro, Santa Maria (RS), CEP 97010-423<br><a href="mailto:volant.suporte@gmail.com">volant.suporte@gmail.com</a></p>
 </main>
 
 <script type="module">
